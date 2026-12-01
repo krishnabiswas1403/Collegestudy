@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="sf-bg" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+    <linearGradient id="sf-accent" x1="18" y1="22" x2="48" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E0E7FF" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#sf-bg)" />
+  <path d="M18 22.5C18 20.567 19.567 19 21.5 19H30C31.105 19 32 19.895 32 21V44.5C32 43.395 30.895 42.5 29.79 42.5H21.5C19.567 42.5 18 40.933 18 39V22.5Z" fill="url(#sf-accent)" fill-opacity="0.95" />
+  <path d="M46 22.5C46 20.567 44.433 19 42.5 19H34C32.895 19 32 19.895 32 21V44.5C32 43.395 33.105 42.5 34.21 42.5H42.5C44.433 42.5 46 40.933 46 39V22.5Z" fill="url(#sf-accent)" fill-opacity="0.82" />
+  <circle cx="46.5" cy="17.5" r="7.5" fill="#10B981" stroke="#FFFFFF" stroke-width="2" />
+  <path d="M43.5 17.5L45.5 19.5L49.5 15.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

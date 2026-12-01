@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-primary-container": "#ede0ff", "primary-fixed-dim": "#d2bbff", "background": "#f8f9ff", "tertiary-fixed": "#68fcbf", "surface-container-high": "#dde9ff", "surface-bright": "#f8f9ff", "surface-variant": "#d5e3fd", "inverse-surface": "#233144", "secondary-fixed": "#cce5ff", "surface-container-highest": "#d5e3fd", "surface": "#f8f9ff", "outline-variant": "#ccc3d8", "secondary": "#006398", "on-background": "#0d1c2f", "on-surface-variant": "#4a4455", "on-primary-fixed": "#25005a", "secondary-fixed-dim": "#93ccff", "on-tertiary-fixed-variant": "#005137", "primary-container": "#7c3aed", "on-primary-fixed-variant": "#5a00c6", "on-tertiary-fixed": "#002114", "on-primary": "#ffffff", "on-error": "#ffffff", "primary-fixed": "#eaddff", "surface-container": "#e6eeff", "on-surface": "#0d1c2f", "on-secondary-fixed": "#001d31", "on-error-container": "#93000a", "on-secondary-container": "#00476e", "surface-dim": "#ccdbf4", "inverse-primary": "#d2bbff", "error": "#ba1a1a", "on-tertiary-container": "#6bffc1", "on-tertiary": "#ffffff", "secondary-container": "#5bb8fe", "error-container": "#ffdad6", "tertiary-container": "#007551", "tertiary-fixed-dim": "#45dfa4", "surface-tint": "#732ee4", "tertiary": "#005a3d", "surface-container-low": "#eff4ff", "surface-container-lowest": "#ffffff", "on-secondary-fixed-variant": "#004b73", "primary": "#630ed4", "on-secondary": "#ffffff", "outline": "#7b7487", "inverse-on-surface": "#ebf1ff" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-2xl": "3rem", "gutter-mobile": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "space-xl": "2rem", "margin": "2rem", "space-md": "1rem", "space-lg": "1.5rem", "margin-mobile": "1rem", "gutter": "1.5rem" }, "fontFamily": { "display-lg": [ "Plus Jakarta Sans" ], "headline-md": [ "Plus Jakarta Sans" ], "headline-lg": [ "Plus Jakarta Sans" ], "headline-sm": [ "Plus Jakarta Sans" ], "body-sm": [ "Plus Jakarta Sans" ], "label-md": [ "Inter" ], "body-lg": [ "Plus Jakarta Sans" ], "headline-lg-mobile": [ "Plus Jakarta Sans" ], "display-lg-mobile": [ "Plus Jakarta Sans" ], "body-md": [ "Plus Jakarta Sans" ], "label-lg": [ "Inter" ], "title-md": [ "Plus Jakarta Sans" ], "label-sm": [ "Inter" ] }, "fontSize": { "display-lg": [ "2.75rem", { "lineHeight": "3.25rem", "letterSpacing": "-0.025em", "fontWeight": "700" } ], "headline-md": [ "1.5rem", { "lineHeight": "2rem", "letterSpacing": "-0.015em", "fontWeight": "600" } ], "headline-lg": [ "2rem", { "lineHeight": "2.5rem", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "headline-sm": [ "1.25rem", { "lineHeight": "1.75rem", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "body-sm": [ "0.8125rem", { "lineHeight": "1.25rem", "fontWeight": "400" } ], "label-md": [ "0.75rem", { "lineHeight": "1rem", "letterSpacing": "0.02em", "fontWeight": "600" } ], "body-lg": [ "1rem", { "lineHeight": "1.5rem", "fontWeight": "400" } ], "headline-lg-mobile": [ "1.5rem", { "lineHeight": "2rem", "letterSpacing": "-0.015em", "fontWeight": "600" } ], "display-lg-mobile": [ "2rem", { "lineHeight": "2.5rem", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "body-md": [ "0.875rem", { "lineHeight": "1.375rem", "fontWeight": "400" } ], "label-lg": [ "0.875rem", { "lineHeight": "1.25rem", "letterSpacing": "0.01em", "fontWeight": "600" } ], "title-md": [ "1.125rem", { "lineHeight": "1.6rem", "fontWeight": "600" } ], "label-sm": [ "0.6875rem", { "lineHeight": "0.875rem", "letterSpacing": "0.03em", "fontWeight": "600" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-64 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between p-space-md"><div class="flex flex-col gap-space-lg"><div class="flex items-center gap-space-sm px-space-xs"><img alt="StudyFlow Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAjFlD0SKVe4xhguD0s1sGfHjGXhem2MRaqlUH3-pAiAhzTobBHWm-0a0Ru2tcquJkxANH9Lw3NRWrPaERslA-ElyDDZ7bvUMqE_w9TbtCTyo7uPxqAP08iEo6-NNVuqCm8kperH7t9_GNNi_ea1b-QJkCBL5t_HXm0hYhRaMwj3H6USJCYN-EEfjriEw_cfO22LfZXgPfY-WAQoQ20KUqy1TB5F-lXS2G1n1-yN-_7"/><span class="font-headline-sm text-headline-sm text-on-surface">StudyFlow</span></div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary font-label-lg text-label-lg rounded-xl shadow-[0_4px_12px_rgba(124,58,237,0.12)]"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="dashboard" href="#"><span class="material-symbols-outlined text-lg">dashboard</span>Dashboard</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="my-tasks" href="#"><span class="material-symbols-outlined text-lg">task_alt</span>My Tasks</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="calendar" href="#"><span class="material-symbols-outlined text-lg">calendar_today</span>Calendar</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="analytics" href="#"><span class="material-symbols-outlined text-lg">insights</span>Analytics</a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm transition-all bg-primary-container text-on-primary font-label-lg text-label-lg rounded-xl shadow-[0_4px_12px_rgba(124,58,237,0.12)]" data-path="profile" href="#"><span class="material-symbols-outlined text-lg">account_circle</span>Profile</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="settings" href="#"><span class="material-symbols-outlined text-lg">settings</span>Settings</a></nav></div><div class="flex flex-col gap-space-md"><div class="bg-surface-container-low rounded-xl p-space-md shadow-[0_1px_3px_rgba(15,23,42,0.04)]"><div class="flex items-center justify-between mb-space-xs"><span class="font-label-sm text-label-sm text-on-surface-variant">Weekly Quota</span><span class="font-label-sm text-label-sm text-primary">80%</span></div><div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden mb-space-xs"><div class="bg-primary h-full rounded-full" style="width: 80%"></div></div><p class="font-body-sm text-body-sm text-on-surface-variant">12/15 assignments done this week</p></div><div class="flex items-center justify-between bg-surface-container-low rounded-xl p-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="Profile" class="w-8 h-8 rounded-full object-cover flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABlurjQIHxIxYbSP2I2ZCj5zA-IP5K4gjNliKVLI4lUw6p93knV1Ukhp1I0pSuYPaDpjwfJ75RASVUMyWKWkSuW0oVLyg7_uacJrfUPTCLbkzwCpcWQaq-uSVPY9KFyTGw3jVHPVGfoE290JFrYwh482aklJ5vGHXwO380ra8sXFaSzE_zOEZBEyLC-L_DY2jQ7b2XK1hRZIuLQsYUhTbUhKJA2uBzWSFslwXCiX8"/><div class="min-w-0"><p class="font-label-md text-label-md text-on-surface truncate">Alex Morgan</p><p class="font-label-sm text-label-sm text-on-surface-variant truncate">CS Junior</p></div></div><button class="text-on-surface-variant hover:text-error hover:bg-error-container/20 p-space-xs rounded-lg transition-colors flex items-center justify-center" title="Log out" type="button"><span class="material-symbols-outlined text-base">logout</span></button></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-md flex-1 max-w-lg"><div class="flex items-center gap-space-xs w-full bg-surface-container-lowest px-space-md py-space-xs rounded-lg shadow-[0_1px_3px_rgba(15,23,42,0.04)]"><span class="material-symbols-outlined text-on-surface-variant text-lg">search</span><input class="bg-transparent w-full font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none" placeholder="Search tasks, notes, courses..." type="text"/></div></div><div class="flex items-center gap-space-md"><div class="hidden sm:flex items-center gap-space-xs bg-surface-container px-space-sm py-space-xs rounded-full"><span class="w-2 h-2 rounded-full bg-tertiary-container"></span><span class="font-label-sm text-label-sm text-on-surface">Fall 2025 Semester</span></div><button class="flex items-center gap-space-xs bg-primary hover:bg-primary-container text-on-primary px-space-md py-space-xs rounded-lg font-label-lg text-label-lg transition-all shadow-[0_4px_12px_rgba(124,58,237,0.12)]" type="button"><span class="material-symbols-outlined text-base">add</span><span>Add Task</span></button><button class="relative p-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded-lg transition-colors" type="button"><span class="material-symbols-outlined text-xl">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full ring-2 ring-surface"></span></button><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_1px_3px_rgba(15,23,42,0.04)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABlurjQIHxIxYbSP2I2ZCj5zA-IP5K4gjNliKVLI4lUw6p93knV1Ukhp1I0pSuYPaDpjwfJ75RASVUMyWKWkSuW0oVLyg7_uacJrfUPTCLbkzwCpcWQaq-uSVPY9KFyTGw3jVHPVGfoE290JFrYwh482aklJ5vGHXwO380ra8sXFaSzE_zOEZBEyLC-L_DY2jQ7b2XK1hRZIuLQsYUhTbUhKJA2uBzWSFslwXCiX8"/></div></header><main class="w-full pt-16 bg-surface min-h-screen px-gutter py-space-lg"><div class="flex flex-col w-full">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div>
+<div class="flex items-center gap-space-xs text-primary font-label-md text-label-md uppercase tracking-wider mb-space-xs">
+<span class="material-symbols-outlined text-base">manage_accounts</span>
+<span>Account &amp; Academic Hub</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Student Profile &amp; Academic Settings</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Manage your academic details, preferences, notifications, and connected university accounts.</p>
+</div>
+<div class="flex items-center gap-space-sm self-start md:self-auto">
+<span class="inline-flex items-center gap-1.5 px-space-md py-space-xs rounded-full bg-tertiary-container/10 text-tertiary-container font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-tertiary-container animate-pulse"></span>
+        Term in Session · W6
+      </span>
+<span class="text-outline-variant font-label-md text-label-md">ID: STU-2023-8941</span>
+</div>
+</div>
+<section class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-surface-container-lowest via-surface-container-low to-surface-container-high/60 shadow-[0_4px_24px_rgba(124,58,237,0.06)] p-space-lg md:p-space-xl mb-space-xl">
+<div class="absolute -right-16 -top-16 w-80 h-80 rounded-full bg-primary-fixed/30 blur-3xl pointer-events-none"></div>
+<div class="absolute right-1/3 -bottom-20 w-64 h-64 rounded-full bg-secondary-fixed/40 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col xl:flex-row xl:items-center justify-between gap-space-xl">
+<div class="flex flex-col sm:flex-row items-start sm:items-center gap-space-lg">
+<div class="relative group flex-shrink-0">
+<div class="relative w-28 h-28 md:w-32 md:h-32 rounded-2xl overflow-hidden shadow-[0_8px_20px_rgba(15,23,42,0.08)] bg-surface-container-highest">
+<img alt="Alex Morgan profile portrait" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABlurjQIHxIxYbSP2I2ZCj5zA-IP5K4gjNliKVLI4lUw6p93knV1Ukhp1I0pSuYPaDpjwfJ75RASVUMyWKWkSuW0oVLyg7_uacJrfUPTCLbkzwCpcWQaq-uSVPY9KFyTGw3jVHPVGfoE290JFrYwh482aklJ5vGHXwO380ra8sXFaSzE_zOEZBEyLC-L_DY2jQ7b2XK1hRZIuLQsYUhTbUhKJA2uBzWSFslwXCiX8"/>
+<button class="absolute inset-0 bg-inverse-surface/60 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center text-on-primary font-label-sm text-label-sm gap-1" type="button">
+<span class="material-symbols-outlined text-lg">photo_camera</span>
+<span>Change</span>
+</button>
+</div>
+<span class="absolute -bottom-1 -right-1 w-6 h-6 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-sm">
+<span class="w-4 h-4 rounded-full bg-tertiary-container flex items-center justify-center" title="Active Student">
+<span class="w-1.5 h-1.5 rounded-full bg-surface-container-lowest"></span>
+</span>
+</span>
+</div>
+<div class="flex flex-col">
+<div class="flex flex-wrap items-center gap-space-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface">Alex Morgan</h2>
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span>Stanford University · Verified</span>
+</span>
+</div>
+<p class="font-title-md text-title-md text-on-surface-variant mt-1">Junior · B.S. in Computer Science · Minor in Data Science</p>
+<div class="flex items-center gap-space-md text-on-surface-variant font-body-sm text-body-sm mt-2">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-primary">school</span>
+              Class of 2026
+            </span>
+<span class="w-1 h-1 rounded-full bg-outline"></span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-secondary">location_on</span>
+              Palo Alto, CA
+            </span>
+<span class="w-1 h-1 rounded-full bg-outline"></span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-tertiary-container">schedule</span>
+              Pacific Time (UTC-7)
+            </span>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm self-start xl:self-center">
+<button class="flex items-center gap-space-xs bg-primary hover:bg-primary-container text-on-primary px-space-lg py-space-sm rounded-lg font-label-lg text-label-lg shadow-[0_4px_12px_rgba(124,58,237,0.18)] transition-all" type="button">
+<span class="material-symbols-outlined text-lg">edit</span>
+<span>Edit Profile</span>
+</button>
+<button class="flex items-center gap-space-xs bg-surface-container-lowest text-error hover:bg-error-container/20 px-space-md py-space-sm rounded-lg font-label-lg text-label-lg shadow-sm transition-all" type="button">
+<span class="material-symbols-outlined text-lg">logout</span>
+<span>Log Out</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-md mt-space-xl pt-space-lg bg-surface-container-lowest/80 rounded-2xl p-space-md backdrop-blur-md shadow-[0_1px_3px_rgba(15,23,42,0.03)]">
+<div class="flex flex-col gap-1 p-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+          Cumulative GPA
+        </span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-display-lg text-display-lg text-on-surface tracking-tight">3.84</span>
+<span class="font-label-md text-label-md text-on-surface-variant">/ 4.00</span>
+</div>
+<span class="font-body-sm text-body-sm text-tertiary-container flex items-center gap-0.5">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+          Top 5% in Dept
+        </span>
+</div>
+<div class="flex flex-col gap-1 p-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+          Tasks Completed
+        </span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-display-lg text-display-lg text-on-surface tracking-tight">142</span>
+<span class="font-label-md text-label-md text-on-surface-variant">milestones</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Across 6 quarters</span>
+</div>
+<div class="flex flex-col gap-1 p-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container"></span>
+          On-Time Rate
+        </span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-display-lg text-display-lg text-on-surface tracking-tight">98%</span>
+<span class="font-label-md text-label-md text-on-surface-variant">punctual</span>
+</div>
+<span class="font-body-sm text-body-sm text-tertiary-container flex items-center gap-0.5">
+<span class="material-symbols-outlined text-sm">check_circle</span>
+          Zero late days used
+        </span>
+</div>
+<div class="flex flex-col gap-1 p-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+          Current Streak
+        </span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-display-lg text-display-lg text-primary tracking-tight">12</span>
+<span class="font-label-md text-label-md text-on-surface-variant">days active</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-0.5">
+<span class="material-symbols-outlined text-sm text-primary">local_fire_department</span>
+          Personal record: 26d
+        </span>
+</div>
+</div>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl">
+<div class="lg:col-span-7 flex flex-col gap-space-xl">
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg md:p-space-xl shadow-[0_1px_3px_rgba(15,23,42,0.04),0_4px_12px_rgba(124,58,237,0.03)]">
+<div class="flex items-center justify-between pb-space-md mb-space-lg bg-surface-container-low/50 -mx-space-lg -mt-space-lg p-space-lg rounded-t-2xl">
+<div class="flex items-center gap-space-sm">
+<span class="p-2 rounded-xl bg-primary-fixed text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">badge</span>
+</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Personal &amp; Academic Information</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Update your public profile and official registrar-linked details</p>
+</div>
+</div>
+<span class="px-space-sm py-1 rounded-full bg-tertiary-container/10 text-tertiary-container font-label-sm text-label-sm flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container"></span>
+            Edit Mode Active
+          </span>
+</div>
+<form class="flex flex-col gap-space-lg" id="profile-form" onsubmit="event.preventDefault(); showSavedToast();">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface flex items-center justify-between" for="full-name">
+<span>Full Name</span>
+<span class="text-outline text-label-sm font-normal">Display name</span>
+</label>
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg px-space-md py-space-sm focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_3px_rgba(167,139,250,0.35)] transition-all" id="full-name" type="text" value="Alex Morgan"/>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface flex items-center justify-between" for="student-id">
+<span>Student ID</span>
+<span class="text-outline text-label-sm font-normal">Registrar Record</span>
+</label>
+<div class="relative flex items-center">
+<input class="w-full bg-surface-container-high/60 text-on-surface-variant font-body-md text-body-md rounded-lg px-space-md py-space-sm pr-9 cursor-not-allowed" id="student-id" readonly="" type="text" value="STU-2023-8941"/>
+<span class="material-symbols-outlined absolute right-3 text-base text-outline" title="Verified by campus registrar">lock</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface flex items-center justify-between" for="email">
+<span>University Email</span>
+<span class="text-tertiary-container text-label-sm font-semibold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-xs">verified</span> Primary
+                </span>
+</label>
+<div class="relative flex items-center">
+<input class="w-full bg-surface-container-high/60 text-on-surface-variant font-body-md text-body-md rounded-lg px-space-md py-space-sm pr-9 cursor-not-allowed" id="email" readonly="" type="email" value="alex.morgan@stanford.edu"/>
+<span class="material-symbols-outlined absolute right-3 text-base text-tertiary-container" title="Verified domain">verified_user</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface flex items-center justify-between" for="grad-date">
+<span>Expected Graduation</span>
+<span class="text-outline text-label-sm font-normal">Academic target</span>
+</label>
+<select class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg px-space-md py-space-sm focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_3px_rgba(167,139,250,0.35)] transition-all" id="grad-date">
+<option value="fall-2025">Fall 2025</option>
+<option selected="" value="spring-2026">Spring 2026</option>
+<option value="fall-2026">Fall 2026</option>
+<option value="spring-2027">Spring 2027</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface flex items-center justify-between" for="major">
+<span>Major / Academic Track</span>
+<span class="text-outline text-label-sm font-normal">Department declaration</span>
+</label>
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg px-space-md py-space-sm focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_3px_rgba(167,139,250,0.35)] transition-all" id="major" type="text" value="Computer Science (Systems Track)"/>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface flex items-center justify-between" for="bio">
+<span>Bio &amp; Study Goals</span>
+<span class="text-outline text-label-sm font-normal">Visible to project teams</span>
+</label>
+<textarea class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg p-space-md focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_3px_rgba(167,139,250,0.35)] transition-all resize-none" id="bio" rows="3">Junior passionate about systems and machine learning. Focusing on staying 2 days ahead of assignment deadlines this quarter.</textarea>
+<span class="font-label-sm text-label-sm text-outline self-end">118 / 250 characters</span>
+</div>
+<div class="pt-space-md flex flex-wrap items-center justify-between gap-space-md">
+<span class="font-label-md text-label-md text-tertiary-container opacity-0 transition-opacity flex items-center gap-1" id="save-status">
+<span class="material-symbols-outlined text-base">check</span>
+              Changes saved successfully
+            </span>
+<div class="flex items-center gap-space-sm ml-auto">
+<button class="px-space-md py-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg transition-colors" type="button">
+                Cancel
+              </button>
+<button class="px-space-lg py-space-sm rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg shadow-[0_4px_12px_rgba(124,58,237,0.18)] transition-all" type="submit">
+                Save Changes
+              </button>
+</div>
+</div>
+</form>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg md:p-space-xl shadow-[0_1px_3px_rgba(15,23,42,0.04),0_4px_12px_rgba(124,58,237,0.03)]">
+<div class="flex items-center justify-between mb-space-lg">
+<div class="flex items-center gap-space-sm">
+<span class="p-2 rounded-xl bg-secondary-fixed text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">notifications_active</span>
+</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Notification Preferences</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Calibrate smart nudges without getting overwhelmed</p>
+</div>
+</div>
+<span class="text-outline-variant font-label-sm text-label-sm">3 of 3 active</span>
+</div>
+<div class="flex flex-col gap-space-md">
+<label class="flex items-center justify-between p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer">
+<div class="flex items-start gap-space-sm pr-space-md">
+<span class="material-symbols-outlined text-xl text-primary mt-0.5">mark_email_unread</span>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Email deadline reminders (24h before)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Daily digest at 8:00 AM for tasks due within tomorrow</p>
+</div>
+</div>
+<div class="relative inline-flex items-center cursor-pointer flex-shrink-0">
+<input checked="" class="sr-only peer" id="toggle-email" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</div>
+</label>
+<label class="flex items-center justify-between p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer">
+<div class="flex items-start gap-space-sm pr-space-md">
+<span class="material-symbols-outlined text-xl text-secondary mt-0.5">phone_iphone</span>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Mobile push notifications</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Urgent updates, study block starts, and room changes</p>
+</div>
+</div>
+<div class="relative inline-flex items-center cursor-pointer flex-shrink-0">
+<input checked="" class="sr-only peer" id="toggle-push" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</div>
+</label>
+<label class="flex items-center justify-between p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer">
+<div class="flex items-start gap-space-sm pr-space-md">
+<span class="material-symbols-outlined text-xl text-tertiary-container mt-0.5">auto_graph</span>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Weekly productivity digest</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sunday evening breakdown of study streaks and completion velocity</p>
+</div>
+</div>
+<div class="relative inline-flex items-center cursor-pointer flex-shrink-0">
+<input checked="" class="sr-only peer" id="toggle-digest" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</div>
+</label>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 flex flex-col gap-space-xl">
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg md:p-space-xl shadow-[0_1px_3px_rgba(15,23,42,0.04),0_4px_12px_rgba(124,58,237,0.03)]">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="p-2 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">auto_stories</span>
+</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Current Course Enrollment</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">16 Units · Full-time enrollment</p>
+</div>
+</div>
+<button class="text-primary hover:text-primary-container font-label-md text-label-md flex items-center gap-0.5" type="button">
+<span>Audit</span>
+<span class="material-symbols-outlined text-base">chevron_right</span>
+</button>
+</div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between p-space-sm rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed text-primary font-label-sm text-label-sm flex items-center justify-center font-bold flex-shrink-0">
+                CS
+              </div>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface truncate">CS 106B: Programming Abstractions</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Prof. Julie Zelenski · Gates Hall B01</p>
+</div>
+</div>
+<span class="flex-shrink-0 ml-2 px-space-sm py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">5 Units</span>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed text-secondary font-label-sm text-label-sm flex items-center justify-center font-bold flex-shrink-0">
+                MATH
+              </div>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface truncate">MATH 51: Linear Alg &amp; Multivariable</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Prof. Brian Conrad · Sloan Hall 380</p>
+</div>
+</div>
+<span class="flex-shrink-0 ml-2 px-space-sm py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">5 Units</span>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm flex items-center justify-center font-bold flex-shrink-0">
+                PSYC
+              </div>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface truncate">PSYC 1: Intro to Cognitive Psychology</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Prof. James Gross · Memorial Auditorium</p>
+</div>
+</div>
+<span class="flex-shrink-0 ml-2 px-space-sm py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">3 Units</span>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest text-on-surface font-label-sm text-label-sm flex items-center justify-center font-bold flex-shrink-0">
+                ENGL
+              </div>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface truncate">ENGL 10: Technical Writing &amp; Ethics</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Prof. Sarah Mesle · Margaret Jacks 200</p>
+</div>
+</div>
+<span class="flex-shrink-0 ml-2 px-space-sm py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">3 Units</span>
+</div>
+</div>
+<div class="mt-space-md p-space-sm rounded-xl bg-surface-container flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-tertiary-container">sync</span>
+            Synced with Axess Student Information System
+          </span>
+<span class="text-outline">Oct 14</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg md:p-space-xl shadow-[0_1px_3px_rgba(15,23,42,0.04),0_4px_12px_rgba(124,58,237,0.03)]">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="p-2 rounded-xl bg-primary-fixed text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">hub</span>
+</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Connected University Accounts</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sync assignments and schedules seamlessly</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between p-space-md rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-xl bg-error-container text-error flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-xl">hub</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-space-xs">
+<p class="font-label-lg text-label-lg text-on-surface truncate">Canvas LMS</p>
+<span class="w-2 h-2 rounded-full bg-tertiary-container"></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Connected · Last synced 12m ago</p>
+</div>
+</div>
+<button class="px-space-md py-1 rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors" type="button">
+              Refresh
+            </button>
+</div>
+<div class="flex items-center justify-between p-space-md rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed text-secondary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-xl">event_available</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-space-xs">
+<p class="font-label-lg text-label-lg text-on-surface truncate">Google Calendar</p>
+<span class="w-2 h-2 rounded-full bg-tertiary-container"></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Connected · Stanford G-Suite</p>
+</div>
+</div>
+<button class="px-space-md py-1 rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors" type="button">
+              Settings
+            </button>
+</div>
+<div class="flex items-center justify-between p-space-md rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-xl bg-surface-container-highest text-on-surface flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-xl">edit_note</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-space-xs">
+<p class="font-label-lg text-label-lg text-on-surface truncate">Notion Workspace</p>
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Not linked · Sync study notes</p>
+</div>
+</div>
+<button class="px-space-md py-1 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md transition-colors" type="button">
+              Connect
+            </button>
+</div>
+</div>
+</div>
+<div class="rounded-2xl p-space-lg bg-surface-container-low shadow-[0_1px_3px_rgba(15,23,42,0.02)]">
+<div class="flex items-center gap-space-sm mb-space-sm">
+<span class="material-symbols-outlined text-lg text-outline">shield</span>
+<h4 class="font-label-lg text-label-lg text-on-surface">Data Control &amp; Privacy</h4>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+          Export your complete study archives, task histories, and personal course graphs at any time.
+        </p>
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-space-xs">
+<button class="flex items-center gap-1.5 px-space-md py-space-xs rounded-lg bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-md text-label-md transition-colors" type="button">
+<span class="material-symbols-outlined text-base">download</span>
+<span>Download My Study Data</span>
+</button>
+<button class="text-error hover:underline font-label-md text-label-md px-space-xs py-space-xs" type="button">
+            Delete Account
+          </button>
+</div>
+</div>
+</div>
+</div>
+<div class="fixed bottom-6 right-6 z-50 flex items-center gap-space-sm bg-inverse-surface text-inverse-on-surface px-space-lg py-space-sm rounded-xl shadow-[0_20px_25px_-5px_rgba(15,23,42,0.2)] opacity-0 pointer-events-none transform translate-y-3 transition-all duration-300" id="toast">
+<span class="material-symbols-outlined text-tertiary-fixed">check_circle</span>
+<span class="font-body-md text-body-md">Profile &amp; academic settings updated!</span>
+</div>
+</div>
+<script>
+  function showSavedToast() {
+    const toast = document.getElementById('toast');
+    const status = document.getElementById('save-status');
+    
+    if (status) {
+      status.style.opacity = '1';
+      setTimeout(() => {
+        status.style.opacity = '0';
+      }, 3500);
+    }
+
+    if (toast) {
+      toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-3');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      
+      setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-3');
+      }, 3200);
+    }
+  }
+</script></main></div></body></html>
